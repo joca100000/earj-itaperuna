@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Prévia institucional do EARJ, em Itaperuna, Rio de Janeiro. Apresentação, contato e localização.">
+  <title>Prévia | EARJ · Escritório de Advocacia Rodrigo Jorge | Itaperuna, RJ</title>
+  <link rel="icon" href="./simbolo.svg">
+  <link rel="stylesheet" href="./estilo.css">
+  <link rel="preload" href="./hero.webp" as="image">
+  <script src="./conteudo.js" defer></script>
+  <script src="./inicio.js" defer></script>
+</head>
+<body id="inicio">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="mast">
+  <div class="frame header">
+    <a class="brand" href="#inicio"><img src="./logo.webp" alt="EARJ — Escritório de Advocacia Rodrigo Jorge"></a>
+    <button class="hamb" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg class="ic"><use href="./icones.svg#Menu"/></svg></button>
+    <nav id="nav" aria-label="Principal">
+      <div><a href="#inicio" aria-current="location">Início</a><a href="#escritorio">O escritório</a><a href="#atuacao">Áreas de atuação</a></div>
+      <div><a href="#equipe">Equipe</a><a href="#contato">Contato</a></div>
+    </nav>
+    <a href="#localizacao" class="restricted" aria-label="Como chegar"><svg class="ic"><use href="./icones.svg#MapPin"/></svg><span>Como chegar</span></a>
+  </div>
+</header>
+<main id="conteudo">
+  <section class="hero" aria-labelledby="nome">
+    <div class="frame">
+      <div class="intro">
+        <div class="kicker">Itaperuna &nbsp;·&nbsp; Rio de Janeiro</div>
+        <h1 id="nome">Escritório de<br> Advocacia<br> <em>Rodrigo Jorge</em></h1>
+        <div class="actions">
+          <a class="gold" href="#contato">Entre em contato </a>
+          <a class="plain" href="#escritorio">O escritório</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="about frame" id="escritorio" aria-labelledby="sobre">
+    <div class="photo"><img src="./columns.webp" alt="" width="1024" height="768"></div>
+    <div class="copy">
+      <div class="kicker">Prévia institucional</div>
+      <h2 id="sobre">O escritório</h2>
+      <p id="apresentacao"></p>
+      <div class="sections">
+        <details id="atuacao">
+          <summary><svg class="ic"><use href="./icones.svg#Scale"/></svg>Áreas de atuação<svg class="ic"><use href="./icones.svg#Plus"/></svg></summary>
+          <p id="areas"></p>
+        </details>
+        <details id="equipe">
+          <summary><svg class="ic"><use href="./icones.svg#Users"/></svg>Equipe<svg class="ic"><use href="./icones.svg#Plus"/></svg></summary>
+          <p id="pessoas"></p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section id="contato" class="contact" aria-labelledby="fale">
+    <div class="frame">
+      <div class="kicker">Itaperuna, RJ</div>
+      <h2 id="fale">Contato e localização</h2>
+      <div class="contacts"><div class="locations">
+        <div><svg class="ic"><use href="./icones.svg#MapPin"/></svg>
+          <div><h3>Endereço</h3><p id="endereco"></p>
+            <button type="button" class="plain" id="copiar"><svg class="ic"><use href="./icones.svg#Copy"/></svg>Copiar endereço</button>
+            <span role="status" id="aviso"></span>
+          </div>
+        </div>
+        <div><svg class="ic"><use href="./icones.svg#Phone"/></svg>
+          <div><h3>Telefone</h3><p><a id="telefone"></a></p></div>
+        </div>
+        <div><svg class="ic"><use href="./icones.svg#Mail"/></svg>
+          <div><h3>E-mail</h3><p><a id="email"></a></p></div>
+        </div>
+        <p id="preliminar">Endereço, telefone e e-mail sujeitos à confirmação.</p>
+        <a class="plain" href="#localizacao">Ver localização </a>
+      </div>
+      <form id="mensagem" autocomplete="off">
+        <h3>Escreva ao escritório</h3>
+        <label for="nome-contato">Nome</label>
+        <input id="nome-contato" required maxlength="80" autocomplete="name">
+        <label for="retorno">Seu e-mail</label>
+        <input id="retorno" required type="email" maxlength="100" autocomplete="email">
+        <label for="texto">Mensagem</label>
+        <textarea id="texto" rows="3" maxlength="600" required aria-describedby="privacidade"></textarea>
+        <p id="privacidade">Evite dados sigilosos. Revise e envie a mensagem no seu aplicativo de e-mail.</p>
+        <button class="gold">Preparar e-mail </button>
+        <div id="rascunho" hidden><a id="abrir" class="plain">Abrir aplicativo de e-mail </a>
+          <button class="plain" type="button" id="copiar-email">Copiar mensagem</button></div>
+        <span role="status" id="resultado"></span>
+      </form></div>
+    </div>
+  </section>
+  <section id="localizacao" class="map" aria-labelledby="mapa-titulo">
+    <div id="mapa"></div>
+    <div class="frame">
+      <div class="address">
+        <div class="kicker">Localização</div>
+        <h2 id="mapa-titulo">Como chegar</h2>
+        <p id="local"></p>
+        <a id="rota" class="plain" target="_blank" rel="noopener noreferrer">Abrir no Google Maps </a>
+      </div>
+      <button id="carregar" class="gold" type="button"><svg class="ic"><use href="./icones.svg#MapPin"/></svg>Carregar mapa do Google</button>
+    </div>
+  </section>
+</main>
+<footer class="frame foot"><span>Prévia institucional para revisão</span><span>EARJ &nbsp; · &nbsp; Escritório de Advocacia Rodrigo Jorge <span id="registro"></span></span><a class="plain" href="#inicio">Voltar ao início </a></footer>
+</body></html>
